@@ -1,0 +1,53 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.color-picker-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  
+}
+h1{
+  font-size: 3rem;
+  margin: 50px;
+  background-color: rgb(128, 128, 184);
+}
+.color-picker{
+  display: flex;
+  flex-direction: center;
+  margin-bottom: 25
+  px;
+  height: 300px;
+  width: 300px;
+  justify-content: center;
+  border: 5px solid rgba(0, 0, 0, 0.411);
+  border-radius: 200px;
+  
+}
+body{
+  background-color: rgb(221, 170, 164);
+}
+label{
+  font-size: 1.5rem;
+  margin-bottom: 2px;
+  font-weight: bold;
+
+
+
+}
+p{
+  font-size: 1.5rem;
+  margin-top: 130px;
+  text-align: center;
+  color: seashell;
+  text-shadow: 5%;
+  font-weight: bold;
+}
+input[type="color"]{
+  width: 150px;
+  align-items: center;
+  height: 50px;
+}
